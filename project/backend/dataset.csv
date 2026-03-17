@@ -1,0 +1,26 @@
+Python,Java,HTML/CSS,JavaScript,Machine Learning,Data Analysis,UI/UX Design,Cybersecurity,Problem Solving,Communication,Artificial Intelligence,Web Development,Design,Security,Research,Business,Mathematics,Career
+1,0,0,0,1,1,0,0,1,0,1,0,0,0,1,0,1,data_scientist
+1,0,0,0,1,1,0,0,0,0,1,0,0,0,0,0,0,data_scientist
+0,0,1,1,0,0,0,0,1,0,0,1,0,0,0,0,0,web_developer
+0,0,1,1,0,0,0,0,0,1,0,1,0,0,0,0,0,web_developer
+0,0,1,0,0,0,1,0,0,1,0,0,1,0,0,0,0,ui_ux_designer
+0,0,0,0,0,0,1,0,1,1,0,0,1,0,0,0,0,ui_ux_designer
+1,0,0,0,0,0,0,1,1,0,0,0,0,1,0,0,0,cybersecurity_analyst
+0,0,0,0,0,0,0,1,1,1,0,0,0,1,0,0,0,cybersecurity_analyst
+1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,software_developer
+0,1,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,software_developer
+1,0,0,0,1,1,0,0,1,1,1,0,0,0,1,0,1,data_scientist
+0,0,1,1,0,0,0,0,1,1,0,1,0,0,0,0,0,web_developer
+0,0,1,0,0,0,1,0,1,1,0,0,1,0,0,0,0,ui_ux_designer
+1,0,0,0,0,0,0,1,1,1,0,0,0,1,0,0,0,cybersecurity_analyst
+1,1,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,software_developer
+1,0,0,0,1,0,0,0,1,0,1,0,0,0,1,0,0,data_scientist
+0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,web_developer
+0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,ui_ux_designer
+0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,cybersecurity_analyst
+1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,software_developer
+1,0,0,0,1,1,0,0,1,0,1,0,0,0,1,1,1,data_scientist
+0,0,1,1,0,0,0,0,1,0,0,1,1,0,0,0,0,web_developer
+0,0,1,0,0,0,1,0,0,1,0,1,1,0,0,0,0,ui_ux_designer
+1,0,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,cybersecurity_analyst
+1,1,0,0,0,0,0,0,1,0,0,0,0,0,1,1,1,software_developer

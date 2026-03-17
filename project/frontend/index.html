@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Career Path Predictor</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts for modern typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Floating AI Background Elements -->
+    <div class="floating-bg-elements">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+        <div class="shape shape-4"></div>
+    </div>
+
+    <div class="app-container">
+        <!-- Navigation / Header -->
+        <header>
+            <div class="logo">
+                <i class="fa-solid fa-brain glow-icon"></i> AI Path Predictor
+            </div>
+        </header>
+
+        <!-- Main Content Area -->
+        <main id="main-content">
+            <!-- Section 1: Home Page -->
+            <section id="home-page" class="page active">
+                <div class="hero">
+                    <h1 class="gradient-text">AI Career Path Predictor</h1>
+                    <p class="subtitle">Discover the best career path based on your skills and interests using Artificial Intelligence.</p>
+                    <button class="primary-btn pulse-glow" onclick="navigateTo('assessment-page')">
+                        <i class="fa-solid fa-rocket"></i> Start Prediction
+                    </button>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-card animated-card glassmorphism">
+                        <div class="icon-wrapper">
+                            <i class="fa-solid fa-clipboard-list"></i>
+                        </div>
+                        <h3>Skill Assessment</h3>
+                        <p>Evaluate your current skill set and educational background accurately.</p>
+                    </div>
+                    <div class="feature-card animated-card glassmorphism">
+                        <div class="icon-wrapper">
+                            <i class="fa-solid fa-robot"></i>
+                        </div>
+                        <h3>AI Recommendation</h3>
+                        <p>Get data-driven career suggestions tailored specifically to your profile.</p>
+                    </div>
+                    <div class="feature-card animated-card glassmorphism">
+                        <div class="icon-wrapper">
+                            <i class="fa-solid fa-map-location-dot"></i>
+                        </div>
+                        <h3>Learning Roadmap</h3>
+                        <p>Follow a structured path to bridge the gap to your dream career.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 2: Career Assessment Page -->
+            <section id="assessment-page" class="page hidden">
+                <div class="form-container card glassmorphism">
+                    <h2 class="gradient-text">Career Assessment</h2>
+                    <p>Tell us about yourself to get personalized recommendations.</p>
+                    
+                    <form id="assessment-form" onsubmit="handlePredict(event)">
+                        <div class="form-group">
+                            <label for="fullName">Full Name</label>
+                            <input type="text" id="fullName" placeholder="Enter your full name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="education">Education Level</label>
+                            <div class="select-wrapper">
+                                <select id="education" required>
+                                    <option value="" disabled selected>Select your education</option>
+                                    <option value="school">School</option>
+                                    <option value="diploma">Diploma</option>
+                                    <option value="btech">BTech</option>
+                                    <option value="graduate">Graduate / Post-Graduate</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Skills <span class="hint">(Select all that apply)</span></label>
+                            <div class="checkbox-grid" id="skills-grid">
+                                <label class="checkbox-label"><input type="checkbox" name="skills" value="Python"> Python</label>
+                                <label class="checkbox-label"><input type="checkbox" name="skills" value="Java"> Java</label>
+                                <label class="checkbox-label"><input type="checkbox" name="skills" value="HTML/CSS"> HTML/CSS</label>
+                                <label class="checkbox-label"><input type="checkbox" name="skills" value="JavaScript"> JavaScript</label>
+                                <label class="checkbox-label"><input type="checkbox" name="skills" value="Machine Learning"> Machine Learning</label>
+                                <label class="checkbox-label"><input type="checkbox" name="skills" value="Data Analysis"> Data Analysis</label>
+                                <label class="checkbox-label"><input type="checkbox" name="skills" value="UI/UX Design"> UI/UX Design</label>
+                                <label class="checkbox-label"><input type="checkbox" name="skills" value="Cybersecurity"> Cybersecurity</label>
+                                <label class="checkbox-label"><input type="checkbox" name="skills" value="Problem Solving"> Problem Solving</label>
+                                <label class="checkbox-label"><input type="checkbox" name="skills" value="Communication"> Communication</label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Interests <span class="hint">(Select all that apply)</span></label>
+                            <div class="checkbox-grid" id="interests-grid">
+                                <label class="checkbox-label"><input type="checkbox" name="interests" value="Artificial Intelligence"> Artificial Intelligence</label>
+                                <label class="checkbox-label"><input type="checkbox" name="interests" value="Web Development"> Web Development</label>
+                                <label class="checkbox-label"><input type="checkbox" name="interests" value="Design"> Design</label>
+                                <label class="checkbox-label"><input type="checkbox" name="interests" value="Security"> Security</label>
+                                <label class="checkbox-label"><input type="checkbox" name="interests" value="Research"> Research</label>
+                                <label class="checkbox-label"><input type="checkbox" name="interests" value="Business"> Business</label>
+                                <label class="checkbox-label"><input type="checkbox" name="interests" value="Mathematics"> Mathematics</label>
+                            </div>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="button" class="secondary-btn" onclick="navigateTo('home-page')">
+                                <i class="fa-solid fa-arrow-left"></i> Back
+                            </button>
+                            <button type="submit" class="primary-btn pulse-glow">
+                                <i class="fa-solid fa-wand-magic-sparkles"></i> Predict My Career
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </section>
+
+            <!-- Section 3: Result Page -->
+            <section id="result-page" class="page hidden">
+                <div class="results-header">
+                    <h2 class="gradient-text">Your AI Analysis is Ready</h2>
+                    <p>Based on your profile, here is your optimal path.</p>
+                </div>
+
+                <div class="result-cards-container">
+                    <!-- Main Recommendation Card -->
+                    <div class="card highlight-card glassmorphism">
+                        <div class="card-header">
+                            <div class="badge glow-badge">Recommended Career</div>
+                            <div class="confidence">
+                                <i class="fa-solid fa-bullseye glow-icon"></i> <span id="result-match-text">85% Match</span>
+                            </div>
+                        </div>
+                        <h2 class="career-title" id="result-title">Data Scientist</h2>
+                        
+                        <!-- Confidence Bar Container -->
+                        <div class="confidence-bar-container">
+                            <div class="confidence-bar-label">
+                                <span>Prediction Confidence</span>
+                                <span id="result-confidence-percent" class="glow-text">85%</span>
+                            </div>
+                            <div class="confidence-bar">
+                                <div class="confidence-fill" id="result-confidence-fill" style="width: 0%;"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="salary-box glassmorphism-inner">
+                            <div class="salary-icon">
+                                <i class="fa-solid fa-money-bill-trend-up"></i>
+                            </div>
+                            <div>
+                                <span class="salary-label">Average Salary (India)</span>
+                                <span class="salary-range" id="result-salary">₹6L – ₹20L per year</span>
+                            </div>
+                        </div>
+
+                        <div class="skills-box">
+                            <h3>Required Skills</h3>
+                            <div class="tags-container" id="result-skills">
+                                <!-- Tags injected via JS -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Roadmap Card -->
+                    <div class="card roadmap-card glassmorphism">
+                        <h3><i class="fa-solid fa-route glow-icon"></i> Learning Roadmap</h3>
+                        <div class="timeline" id="result-roadmap">
+                            <!-- Roadmap injected via JS -->
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-actions result-actions">
+                    <button class="secondary-btn" onclick="navigateTo('assessment-page')">
+                        <i class="fa-solid fa-rotate-left"></i> Retake Assessment
+                    </button>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Loading Overlay -->
+    <div id="loading-overlay" class="overlay hidden">
+        <div class="spinner-container glassmorphism">
+            <div class="ai-brain-spinner">
+                <i class="fa-solid fa-brain"></i>
+            </div>
+            <p id="loading-text" class="gradient-text">Analyzing profile using AI...</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
